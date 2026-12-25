@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MapsSettings>
+	<VersionXmlGame>0.1</VersionXmlGame>
+	<!--ОСТАВИТЬ БЕЗ ИЗМЕНЕНИЙ-->
+	<NameMapRu>Новая карта</NameMapRu>
+	<!--Название карты на русском-->
+	<NameMapEn>New Map</NameMapEn>
+	<!--Название карты на английском-->
+	<DescriptionRu>Здесь описание на Русском языке</DescriptionRu>
+	<!--Описание карты на русском-->
+	<DescriptionEn>Here is the description in English</DescriptionEn>
+	<!--Описание карты на русском-->
+	<Author>Unknown</Author>
+	<!--Автор карты-->
+	<FileScreenshotName>fileName.png</FileScreenshotName>
+	<!--название файла скриншота с расширением-->
+	<MapForPowerfulPhone>1</MapForPowerfulPhone>
+	<!--Карта для мощных устройств? 1/0 true/false-->
+	<IsSupportIos>0</IsSupportIos>
+	<!--1/0 true/false (см.документацию)-->
+	<MinimalVersionGame>1.0</MinimalVersionGame>
+	<!--Минимальная версия игры-->
+	<MapVersion>0.1</MapVersion>
+	<!--Версия карты-->
+</MapsSettings>

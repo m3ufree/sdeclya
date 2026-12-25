@@ -1,0 +1,17 @@
+{
+    "maps": [
+        {
+            "MapTitleEn": "Steklyannoye Winter",
+            "MapTitleRu": "Стеклянное зимой",
+            "DescriptionEn": "A cozy snowy village with wooden houses, a central square and a frozen pond",
+            "DescriptionRu": "Уютное зимнее село с деревянными домиками, центральной площадью и замёрзшим прудом",
+            "Author": "Vibe Code",
+            "ScreenshotPath": "Assets/Steklyannoye - Winter Map/icoMapSteklyannoye.png",
+            "IsForPowerfulPhone": false,
+            "MinimalGameVersion": "1.3.1",
+            "MapVersion": "0.1",
+            "ScenePath": "Assets/Steklyannoye - Winter Map/Steklyannoye - Scene.unity",
+            "ResourceFolderPath": "Assets/Steklyannoye - Winter Map/ResourcesSteklyannoye"
+        }
+    ]
+}

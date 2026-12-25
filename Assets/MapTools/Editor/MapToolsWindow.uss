@@ -1,0 +1,83 @@
+.map-tools {
+    --surface: #e4e4e4;
+    --panel: #f0f0f0;
+    --line: #bdbdbd;
+    --ink: #262626;
+    --muted: #5b5b5b;
+    --selection: #c8c8c8;
+    --accent: #777777;
+    flex-grow: 1;
+    background-color: var(--surface);
+    color: var(--ink);
+}
+.map-tools.dark {
+    --surface: #383838;
+    --panel: #333333;
+    --line: #292929;
+    --ink: #e9e9e9;
+    --muted: #aeaeae;
+    --selection: #505050;
+    --accent: #ababab;
+}
+#map-list { flex-grow: 1; min-height: 0; }
+#library-version { flex-shrink: 0; margin: 6px 0 0 6px; color: var(--muted); font-size: 11px; }
+.workspace { flex-grow: 1; min-height: 0; flex-direction: row; }
+.sidebar {
+    width: 26%; max-width: 310px; min-width: 182px; flex-shrink: 0;
+    padding: 10px 6px; background-color: var(--panel);
+    border-right-width: 1px; border-right-color: var(--line);
+}
+.library-header { flex-direction: row; align-items: center; margin-bottom: 9px; height: 25px; }
+#library-title { flex-grow: 1; margin-left: 6px; -unity-font-style: bold; }
+.library-header Button { height: 22px; margin-top: 0; margin-bottom: 0; }
+#map-menu {
+    width: 24px; flex-shrink: 0; padding: 0;
+    flex-direction: column; align-items: center; justify-content: center;
+}
+.menu-dot {
+    width: 2px; height: 2px; flex-shrink: 0; margin: 1px 0;
+    border-radius: 1px; background-color: var(--muted);
+}
+.map-row {
+    flex-direction: row; justify-content: flex-start; align-items: center;
+    height: 33px; margin: 1px 0; padding-left: 8px; background-color: rgba(0,0,0,0);
+    border-width: 0; border-bottom-width: 1px; border-bottom-color: var(--line);
+    border-radius: 3px; color: var(--ink);
+}
+.map-row:hover { background-color: var(--line); }
+.map-row.selected { background-color: var(--selection); }
+.map-row Label { flex-shrink: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.map-icon { width: 17px; height: 17px; margin-right: 9px; flex-shrink: 0; }
+#form-scroll { flex-grow: 1; flex-basis: 0; min-width: 0; }
+.editor { padding: 13px 16px 16px; }
+.map-title { font-size: 21px; -unity-font-style: bold; margin-bottom: 8px; white-space: normal; }
+.form-divider { height: 1px; flex-shrink: 0; background-color: var(--line); margin: 11px 0 9px; }
+.editor .unity-base-field { min-height: 23px; margin-top: 2px; margin-bottom: 2px; }
+.editor .unity-base-field__label { width: 151px; min-width: 151px; margin-right: 5px; }
+.editor .unity-text-field__input { white-space: normal; padding: 2px 5px; }
+.screenshot-row { flex-direction: row; align-items: center; }
+.screenshot-row .unity-text-field { flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-width: 0; }
+.screenshot-row .unity-text-field__input { min-width: 0; overflow: hidden; }
+.screenshot-row Button { flex-shrink: 0; }
+.preview-frame { margin: 3px 3px 7px 159px; align-items: flex-start; }
+.preview-frame Image { max-width: 100%; }
+.preview-frame Label { color: var(--muted); white-space: normal; }
+.footer { flex-shrink: 0; border-top-width: 1px; border-top-color: var(--line); padding: 7px 10px; }
+.build-actions { flex-direction: row; margin-bottom: 5px; }
+.build-actions Button { flex-grow: 1; flex-basis: 0; height: 34px; font-size: 13px; -unity-font-style: bold; }
+.build-actions Button { background-color: var(--selection); }
+.build-actions Button:hover { border-color: var(--accent); }
+.footer Foldout { background-color: var(--panel); padding: 4px 8px; border-radius: 3px; }
+.summary { color: var(--muted); margin: 3px 0; padding-left: 0; }
+.summary.failed { color: #d87869; }
+#build-log { max-height: 86px; }
+#build-log Label { white-space: normal; margin: 2px 0; }
+#build-log Button { align-self: flex-start; margin-left: 0; }
+
+
+/* At narrow widths keep both library actions together on the second line. */
+.compact .library-header { flex-wrap: wrap; height: auto; }
+.compact #library-title { flex-basis: 100%; margin-bottom: 4px; }
+.compact .editor { padding-left: 10px; padding-right: 10px; }
+.compact .editor .unity-base-field__label { width: 126px; min-width: 126px; white-space: normal; }
+.compact .preview-frame { margin-left: 134px; }
